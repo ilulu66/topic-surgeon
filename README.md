@@ -9,7 +9,7 @@
 
 一个帮你看选题行不行的 Claude Code Skill。基于刘军强《写作是门手艺》(2025 修订版) 第 7-10 章方法论提炼。名字带"surgeon"——切题嘛，得有点手术刀的感觉。
 
-![用户视角](assets/user-view.png)
+![系统工作台](assets/system-view.png)
 
 ---
 
@@ -176,13 +176,13 @@ git clone https://github.com/your-username/topic-surgeon.git \
 
 除了命令行诊断，还提供两张配套可视化卡片：
 
-**用户视角**（一张图讲清楚工具包怎么用）：
-
-![用户视角](assets/user-view.png)
-
 **系统工作台**（一个完整诊断工作台的总览）：
 
 ![系统工作台](assets/system-view.png)
+
+**用户视角**（一张图讲清楚工具包怎么用）：
+
+![用户视角](assets/user-view.png)
 
 ### 渲染自己的版本
 
