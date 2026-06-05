@@ -174,15 +174,9 @@ git clone https://github.com/your-username/topic-surgeon.git \
 
 ## 可视化卡片
 
-除了命令行诊断，还提供两张配套可视化卡片：
-
-**系统工作台**（一个完整诊断工作台的总览）：
+除了命令行诊断，还提供一张配套可视化卡片（系统工作台）：
 
 ![系统工作台](assets/system-view.png)
-
-**用户视角**（一张图讲清楚工具包怎么用）：
-
-![用户视角](assets/user-view.png)
 
 ### 渲染自己的版本
 
